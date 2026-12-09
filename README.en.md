@@ -3,7 +3,7 @@
 **English · [Français](README.md)**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 Elyne Cyber combines **local defense** with adversarial training editions. The defense service observes system signals, evaluates them against its policy, and applies bounded responses. Models may contribute to analysis; action authorization remains deterministic.
 
@@ -20,6 +20,6 @@ Elyne Cyber runs as a service separate from **EAS Defense**. Tests have shown fu
 - [Architecture and trust domains](docs/architecture.en.md)
 - [Tests and limitations](docs/evidence.en.md)
 - [Rights and viewing terms](NOTICE.md)
-- [EAS Defense](https://github.com/deharoalexandre-cyber/EAS-Defense)
+- [EAS Defense](https://github.com/ELYNE-CORP/EAS-Defense)
 
 R45 Cyber source is retained in the private EAS repository. This public repository presents the product family without exposing code, defense policy, attack rules, or laboratory traces. [Contact Elyne Corp](mailto:admin@elynecorp.fr) · [Catalog](https://elynecorp.com/).
